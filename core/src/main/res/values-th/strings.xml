@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="attribution_proximity">กุญแจดิจิทัลและ Bluetooth ระยะใกล้</string>
+    <string name="notification_channel_charging">การชาร์จและแบตเตอรี่</string>
+    <string name="notification_channel_charging_description">ความคืบหน้าการชาร์จ ปัญหาการชาร์จ และการแจ้งเตือนแบตเตอรี่</string>
+    <string name="notification_channel_security">ความปลอดภัยและการจอด</string>
+    <string name="notification_channel_security_description">สัญญาณเตือน การบุกรุก การลากรถ และการจอดผิดปกติ</string>
+    <string name="notification_channel_vehicle">การควบคุมรถ</string>
+    <string name="notification_channel_vehicle_description">ข้อความเกี่ยวกับล็อก ประตู กระจก ปรับอากาศ และการควบคุมระยะไกล</string>
+    <string name="notification_channel_updates">อัปเดตซอฟต์แวร์</string>
+    <string name="notification_channel_updates_description">อัปเดตซอฟต์แวร์รถและผลการติดตั้ง</string>
+    <string name="notification_channel_service">แจ้งเตือนเข้าศูนย์</string>
+    <string name="notification_channel_service_description">ข้อความบำรุงรักษา บริการ และบริการหลังการขาย</string>
+    <string name="notification_channel_news">ข่าวและข้อเสนอ</string>
+    <string name="notification_channel_news_description">ข่าว Zeekr กิจกรรม และข้อเสนอ</string>
+    <string name="notification_channel_other">การแจ้งเตือนรถอื่น ๆ</string>
+    <string name="notification_channel_other_description">อาจมีสัญญาณเตือนความปลอดภัยเบื้องหลังและข้อความรถที่ไม่ระบุหมวดหมู่</string>
+    <string name="proximity_notif_title">กุญแจดิจิทัล Z-MORE กำลังทำงาน</string>
+    <string name="proximity_notif_text">เชื่อมต่อกุญแจไว้สำหรับล็อกและปลดล็อก</string>
+    <string name="proximity_channel_name">กุญแจดิจิทัล</string>
+</resources>

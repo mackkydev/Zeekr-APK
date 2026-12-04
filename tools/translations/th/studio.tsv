@@ -1,0 +1,47 @@
+vehicle_charge_limit_drag_hint	ลากตัวเลื่อนบนแถบเพื่อปรับ
+vehicle_amps_lower_cd	ลดกระแสชาร์จ
+vehicle_amps_raise_cd	เพิ่มกระแสชาร์จ
+vehicle_charge_stat_power	กำลังไฟ
+vehicle_charge_stat_current	กระแส
+vehicle_charge_stat_full_in	เต็มใน
+vehicle_charge_phases	%1$d เฟส
+location_updated_fmt	อัปเดต %1$s
+location_rpa_hint	เปิดโหมดจอดรถระยะไกลจากจอกลางรถก่อน
+sec_studio_subtitle	ดูแลรถของคุณขณะจอด
+sec_studio_arm	เปิดเฝ้าระวัง
+sec_studio_disarm	ปิดเฝ้าระวัง
+sec_studio_access_title	การเข้าถึง
+sec_studio_access_hint	ต้องใช้ PIN ยืนยันทุกการเปลี่ยนแปลง
+sched_studio_subtitle	กำหนดเวลาชาร์จและออกเดินทาง บันทึกไว้บนรถ
+sched_studio_charge_switch	ชาร์จตามเวลานี้
+journey_studio_subtitle	การเดินทางที่รถบันทึกไว้
+journey_studio_trips_shown	การเดินทางที่แสดง
+setup_studio_subtitle	ใช้โทรศัพท์เป็นกุญแจรถผ่าน Bluetooth
+setup_studio_pill_active	ใช้งานอยู่
+setup_studio_pill_not_set_up	ยังไม่ได้ตั้งค่า
+setup_studio_pill_connected	เชื่อมต่อแล้ว
+setup_studio_calibration	การปรับเทียบ
+setup_studio_calibrated	ปรับเทียบแล้ว
+setup_studio_calib_door	ที่ประตู
+setup_studio_calib_far	ที่ระยะ 6 ม.
+ota_studio_checked_at	ตรวจสอบเวลา %1$s
+aa_studio_state_on	เปิด
+aa_studio_state_off	ปิด
+aa_studio_state_unsupported	ไม่รองรับ
+settings_studio_diagnostics	บันทึกและการวินิจฉัย
+settings_studio_dev_tools	เครื่องมือผู้พัฒนา
+settings_studio_dev_hint	ฟีเจอร์ทดลองในหน้านี้และเมนูอื่น
+settings_studio_version_line	เวอร์ชัน %1$s
+settings_studio_region_hint	เซิร์ฟเวอร์ Zeekr ที่บัญชีของคุณใช้งาน
+settings_studio_region_verified	ยืนยันแล้ว
+settings_studio_region_experimental	ทดลอง
+inbox_studio_has_unread	คุณมีข้อความที่ยังไม่ได้อ่าน
+inbox_studio_all_read	อ่านทั้งหมดแล้ว
+inbox_studio_unread_cd	ยังไม่ได้อ่าน
+carshare_studio_people	ผู้ที่มีสิทธิ์ใช้งาน
+carshare_studio_empty_body	ผู้ที่ได้รับแชร์จะแสดงที่นี่ คุณสามารถเพิกถอนสิทธิ์ได้ทุกเมื่อ
+onb_studio_region_lead	เลือกภูมิภาคของรถและบัญชี เพื่อใช้เซิร์ฟเวอร์ Zeekr ที่ถูกต้อง
+onb_studio_region_keys_note	แต่ละภูมิภาคต้องใช้คีย์ของตนเอง (zeekr_key_extractor --region %1$s) คุณจะใส่คีย์ในขั้นถัดไป
+onb_studio_region_verified	ยืนยันแล้ว
+onb_studio_region_experimental	ทดลอง
+onb_studio_key_not_set	ยังไม่ได้ตั้งค่า

@@ -1,0 +1,1851 @@
+{
+  "tag": "v0.3.1",
+  "tree": "5dad8e2d35b64ceb8f6f76b4a58b2443e2b42260",
+  "files": [
+    {
+      "path": ".editorconfig",
+      "size": 3284,
+      "sha": "cf2b9f4bed6c5a2a5c391ba6a1034a7d73967912"
+    },
+    {
+      "path": ".gitattributes",
+      "size": 646,
+      "sha": "f72d4279e99af2091fc1b412f57552d809f98f07"
+    },
+    {
+      "path": ".gitignore",
+      "size": 1456,
+      "sha": "91829992c5521240098175c34a53950ff79f3532"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 33316,
+      "sha": "15bac838143acf0fef8d87cf08b9ee56fc6d28ab"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1064,
+      "sha": "f9248e6daec07d503af14021f2ac4d7a1850e337"
+    },
+    {
+      "path": "README.md",
+      "size": 18370,
+      "sha": "55db94e68645895dec369872db600d15ad8e8e5f"
+    },
+    {
+      "path": "aa/build.gradle.kts",
+      "size": 3156,
+      "sha": "f0dddd0fd913a9c809f9ea89fc7ef15a2cbf2927"
+    },
+    {
+      "path": "aa/consumer-rules.pro",
+      "size": 523,
+      "sha": "facaef505487c52f9fdb85ff6e91eac0c0a796ec"
+    },
+    {
+      "path": "aa/src/main/AndroidManifest.xml",
+      "size": 4153,
+      "sha": "d85af2210bee092ff597f7a18a1eb70eaa6b3001"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/connectors/CarHandshakeClient.java",
+      "size": 51128,
+      "sha": "55e8949e0996f2328515a181899ce74f90370683"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/connectors/CarHandshakeClientManager.java",
+      "size": 2147,
+      "sha": "93d7e82ef5fc6cd2307d5b14ecc1a72d0e43e3bb"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/AAMessage.java",
+      "size": 5918,
+      "sha": "a9dbe0bbdf8ce284103e7297c68077937e525531"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/AAStarter.java",
+      "size": 731,
+      "sha": "dd3e2d6ff2d4abb56047a8afb8fb8e7eecc603b8"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/Constants.java",
+      "size": 1062,
+      "sha": "bfbf11d73afdb91b87483cf469540a66f2d75a76"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/GearheadSettings.java",
+      "size": 6967,
+      "sha": "dcc51193b78a95519e389cb74acfc668c76a6cd0"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/KnowDevicesStore.java",
+      "size": 1481,
+      "sha": "68a9b59798c5737fb0604dc9791b4f27b7c07101"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/Util.java",
+      "size": 1324,
+      "sha": "7dab1b6b3a8a9e569d467b8c092c70cadaf99aae"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/bt/AaBtProtoClient.java",
+      "size": 5888,
+      "sha": "015ba8a6c43f6ced5192c8a0b7cc75a004ea0fda"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/energymodel/EnergyModel.java",
+      "size": 28931,
+      "sha": "0b834f664f54830b18d1ec200ca5321c09044105"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/energymodel/EnergyModelFromJson.java",
+      "size": 14449,
+      "sha": "91db6677280784e3e6fb751d8ceef4fe4fe044f0"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/energymodel/EnergyProfiles.java",
+      "size": 3559,
+      "sha": "a1a8e99a14a154b2061b640045da1883f7097d90"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/interfaces/HandshakeCallbacks.java",
+      "size": 775,
+      "sha": "79a72d12cdb20eddfaf21197443f5a84b390406b"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/interfaces/ServiceThreadPair.java",
+      "size": 1827,
+      "sha": "0be4c84111cc52608d1ea4967185045ba0814e8b"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/messageprocessors/EnergyModelTranslator.java",
+      "size": 19887,
+      "sha": "c06b42e87a0baaeaf037804adcd69665ca473a46"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/simulators/AASimulator.java",
+      "size": 7151,
+      "sha": "856655531259bc98c5bd86052501a1aee70cc1f5"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/simulators/CarSimulator.java",
+      "size": 19424,
+      "sha": "a6f0b3793bfd5e9b0dd3a06170cb10db956e9c15"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/simulators/PhoneSimulator.java",
+      "size": 9275,
+      "sha": "225f3a6f99c68a587ae6a15b67232db887d2e7a8"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/ssl/AACertExtractor.java",
+      "size": 24038,
+      "sha": "4da1f2132d5cd710a4168b74cea8785af92fc449"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/ssl/CertProvider.java",
+      "size": 11633,
+      "sha": "22e9b34e75e1c941c17aedb6cb9c40f490aa7b07"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/ssl/GearheadApkDownloader.java",
+      "size": 12566,
+      "sha": "fd766aea032958c69e8627a4b4a96dd472bb1f4e"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/ssl/NioSSL.java",
+      "size": 5389,
+      "sha": "740ebf6174d6b864876b6f8ba2ca591b3ac7854a"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/ssl/NioSslPeer.java",
+      "size": 20424,
+      "sha": "c5df1bcb8b832096dd21fd03a67fff30e38d1118"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/ssl/NoSSLv3SocketFactory.java",
+      "size": 11679,
+      "sha": "a1238d5e6befe0aaa3937286772cd3cd216073d9"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/ssl/ObfuscationUtils.java",
+      "size": 723,
+      "sha": "1e62b38f87aec63a4bec80f37ed732f63aa8db97"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/ssl/adb.java",
+      "size": 710,
+      "sha": "9cb1d1a8e8262fbfca4797d96817cb9cda13642d"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/ssl/sslEngineBuilder.java",
+      "size": 3306,
+      "sha": "b4ceeb6348d3a3f39be09c923b478f15fc0dfdad"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/streams/ByteArrayHandler.java",
+      "size": 1833,
+      "sha": "9e1d2cd210e029185788a13357ca64fbfec8304d"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/streams/InOutStream.java",
+      "size": 6911,
+      "sha": "20b9491727cd0560bddc64bbce26da424b5433dc"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/weather/OutsideTempService.java",
+      "size": 8899,
+      "sha": "e2a5131aa5812eb89d37625fe8be82536cbb8289"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/wifi/WifiConnector.java",
+      "size": 5738,
+      "sha": "20ada0cba661b7b40f7067bc819eb931b94fd0d2"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/wifi/WifiEnableActivity.java",
+      "size": 3759,
+      "sha": "aef26151415c18b7c8423def47ceb561ff65f8df"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/helpers/wifi/WifiEnabler.java",
+      "size": 4652,
+      "sha": "3ecbd5f39ffd217a83a4852962e1e162fc129b74"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/AAFraming.java",
+      "size": 3910,
+      "sha": "d32306c2f7ca501a25ba79b4c5e3a09b08318025"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/CameraStore.java",
+      "size": 5129,
+      "sha": "0d61a404f5314947010e5e1379ae43584d7116c3"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/CarLocationStore.java",
+      "size": 2179,
+      "sha": "168a07835e69314fc9aa10d937d674bddda9cb96"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/ClusterInfo.java",
+      "size": 7725,
+      "sha": "82e0bd2ab287905bddd46ba1177a1c8a8dc54e42"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/ClusterVideoEncoder.java",
+      "size": 9892,
+      "sha": "8c795f9aa016df9f6340bbae65e2efb2f61c857b"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/ClusterVideoSession.java",
+      "size": 24338,
+      "sha": "d14797a09a29ed079f969deae8d05c78a7be42f8"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/CompassRenderer.java",
+      "size": 12903,
+      "sha": "1a7e7277988a52ee31f132343ce1e4cd1c669a94"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/GatsoUpdater.java",
+      "size": 9579,
+      "sha": "430443652f54bb00d29042a5572bc0eb0cf99c51"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/Geo.java",
+      "size": 2342,
+      "sha": "ac22245c93e53139b9d776f1f6f15311a5b5baa9"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/HudConfig.java",
+      "size": 2664,
+      "sha": "e7d7d232cbe07aae44ffdc74c313b84c52036542"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/HudMarker.java",
+      "size": 1339,
+      "sha": "2619bd2e9373fb834aec060fba26e7e09e35164d"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/HudState.java",
+      "size": 4218,
+      "sha": "1944111752ced2b31aa452d3b586cca46665d4a9"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/Net.java",
+      "size": 1927,
+      "sha": "98c73221f0b8d1be33d124d135564aa939c90106"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/WarningSound.java",
+      "size": 1556,
+      "sha": "cbb1597b4287e63994298777c08efcc5f1560e79"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/waze/PoliceAlert.java",
+      "size": 1199,
+      "sha": "2d901b545731a6ef023d4a35706e3122f15da656"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/waze/WazeClient.java",
+      "size": 5479,
+      "sha": "a65cc4078d449f63c40b760d1d9f91a820cf4a46"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/waze/WazePoller.java",
+      "size": 6274,
+      "sha": "033b5f95929ff54664065cbd7e162e35c30cf2ea"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/hud/waze/WazeTester.java",
+      "size": 5710,
+      "sha": "b91aaf1203a7e4ff19e2f96f65c71e38a756a1ba"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/receivers/BluetoothReceiver.java",
+      "size": 8274,
+      "sha": "0f229228130d80aff960ad5a3e27d8fa8a06ba94"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/services/MainTaskService.java",
+      "size": 38568,
+      "sha": "fda90ebd7b809833586c67145b989b6313d586f3"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/status/AppStatus.java",
+      "size": 3034,
+      "sha": "24f0d44a8e80504f5dbaf9dea1585850d8c1692a"
+    },
+    {
+      "path": "aa/src/main/java/io/aawireless/wirelessaamanipulator/storage/SelectionStore.java",
+      "size": 1890,
+      "sha": "ec8e61ef13e3e0f896e907c9ea2561ab13263a54"
+    },
+    {
+      "path": "aa/src/main/proto/AndroidAuto.proto",
+      "size": 51183,
+      "sha": "f7d7a54cd7bf7e8ef3557a5b8b3375f38734c582"
+    },
+    {
+      "path": "aa/src/main/proto/AndroidAutoBluetooth.proto",
+      "size": 2824,
+      "sha": "bef8aea1525c52510a1b518546bd733d056eb9c8"
+    },
+    {
+      "path": "aa/src/main/proto/ev.proto",
+      "size": 2734,
+      "sha": "daa664dacd39a554c8a54448ef756edfba6b9b28"
+    },
+    {
+      "path": "aa/src/main/res/drawable/outline_bluetooth_connected_24.xml",
+      "size": 785,
+      "sha": "d66510cc17c7eb3aeeac0a7bebcfd4b1c08b3418"
+    },
+    {
+      "path": "aa/src/main/res/raw/zeekr_001_awd_100.json",
+      "size": 53175,
+      "sha": "7ee5a42d5b108b6b09841dca91d5a02d7c106322"
+    },
+    {
+      "path": "aa/src/main/res/raw/zeekr_001_rwd_100.json",
+      "size": 52947,
+      "sha": "d4f4581075817df1a34ea18fa88518560cbeef06"
+    },
+    {
+      "path": "aa/src/main/res/raw/zeekr_001fr.json",
+      "size": 53303,
+      "sha": "9164e1b1fc5202c7036c0699245aaa5e340f328e"
+    },
+    {
+      "path": "aa/src/main/res/raw/zeekr_009_116.json",
+      "size": 53038,
+      "sha": "652f168790ecdb2b9fb79bbeaa06a5ad3ba65b5c"
+    },
+    {
+      "path": "aa/src/main/res/raw/zeekr_009_140.json",
+      "size": 53038,
+      "sha": "8fa9c32f25499b5df1a24602a22fc51e69a3b890"
+    },
+    {
+      "path": "aa/src/main/res/raw/zeekr_7gt.json",
+      "size": 53102,
+      "sha": "54f2fe543c336df2ca492dcbde95a9985f8af1aa"
+    },
+    {
+      "path": "aa/src/main/res/raw/zeekr_7gt_75.json",
+      "size": 52945,
+      "sha": "3f83bc303bc7f15bc7ab57b320e93764b5fb6b4c"
+    },
+    {
+      "path": "aa/src/main/res/raw/zeekr_7gt_lr.json",
+      "size": 52947,
+      "sha": "9139af490c5f4378553bc75d21d950f844ad60b7"
+    },
+    {
+      "path": "aa/src/main/res/raw/zeekr_7x.json",
+      "size": 53097,
+      "sha": "56d74938a933a7bd3bf441d4cd45283033ffc16a"
+    },
+    {
+      "path": "aa/src/main/res/raw/zeekr_x.json",
+      "size": 52945,
+      "sha": "4a67673159804f1707991ce5cf7eac49a485003a"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "size": 4850,
+      "sha": "5ec8088355edce05c41ae1cb33125a91788c9fa6"
+    },
+    {
+      "path": "app/lint-baseline.xml",
+      "size": 19527,
+      "sha": "2d8587744c61b423d8514581d58d4b5ef6ab9ed0"
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "size": 7331,
+      "sha": "017b0745ca3499e55c9499e33308ce909ed20d0b"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "size": 6299,
+      "sha": "791defd7828a6f7791dae11209c408932f679a42"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/AaCertMaintenance.kt",
+      "size": 3839,
+      "sha": "4c4c0d2ea45fa81d74f46f188f403ce207fd4389"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/App.kt",
+      "size": 6704,
+      "sha": "376e85e2b43d37aeb2916fab178d13b629456c8b"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/MainActivity.kt",
+      "size": 2006,
+      "sha": "1cbc7e94187cb2cdb7656a7fa05d23e098e1aa92"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/SendToCarActivity.kt",
+      "size": 12303,
+      "sha": "1b502e04f86eb1e0f91157a1fdeb74532ca96b13"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/forceunlock/ForceUnlockActivity.kt",
+      "size": 24302,
+      "sha": "bea3e5d29bca584bda1f61a230ce2356b3d274c0"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/forceunlock/ForceUnlockManager.kt",
+      "size": 8835,
+      "sha": "a6459c30b1547714989a1c1be02a55df764dc70a"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/push/OtaStatusBus.kt",
+      "size": 1541,
+      "sha": "13f0968c61fa4b3173c697f2e2c43ff2266223d9"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/push/ZeekrFcmService.kt",
+      "size": 7234,
+      "sha": "c06948e447e0392b4b3f1e6789de9da7a9a02b0a"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/AndroidAutoScreen.kt",
+      "size": 24723,
+      "sha": "1f0a5675bc15f3db6c3599439da972e713da5bc8"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/AndroidAutoStudio.kt",
+      "size": 13619,
+      "sha": "571cff624d3c4f99a01f0ea33046c8cbe95935c7"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/AppBootstrap.kt",
+      "size": 5912,
+      "sha": "68a454e4c460d5a7089da432eccbe4a4d6eea7db"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/AppRoot.kt",
+      "size": 40853,
+      "sha": "525b81f388500b3d9ce89c5868b514b181912d6e"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/CarCatalog.kt",
+      "size": 9417,
+      "sha": "6e24456d2e8bebcf63f8b47feaec3959ab1d1dde"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/CarShareScreen.kt",
+      "size": 12625,
+      "sha": "b849b2b4fe215ee604409bc2144effa7ea807631"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/CarShareStudio.kt",
+      "size": 6187,
+      "sha": "c6d595743ababf4e29773f3a18a30809aa8cd166"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/ClimateStudio.kt",
+      "size": 13124,
+      "sha": "d66a6c47bb392ca1f9eae96f21af6c53b542f1b6"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/CommandIcons.kt",
+      "size": 3502,
+      "sha": "61806efcad9b83ea4707346182acf2e658583a5a"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/Components.kt",
+      "size": 10523,
+      "sha": "35c4a9c4b8eb4d73f5510fed5595e244e6ec9ed1"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/ControlsScreen.kt",
+      "size": 23710,
+      "sha": "d5392f03642363658c0a3f3817d73a055fd20af9"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/Hero3d.kt",
+      "size": 27828,
+      "sha": "829569cac4b4f3e9dfc753cc2edad34310a4b4c7"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/HeroLab.kt",
+      "size": 15667,
+      "sha": "96e53626d8bced6ce2fec73dae95bdb69500c26f"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/InboxScreen.kt",
+      "size": 15653,
+      "sha": "0ef10832653271d8600de7b7f2c28bd3a6690096"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/InboxStudio.kt",
+      "size": 10823,
+      "sha": "a6a22f01accc474792af88338ca750b5da47a605"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/JourneyScreen.kt",
+      "size": 29414,
+      "sha": "8efd7527d16f2407fe0cf0435fe24598f3e12619"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/JourneyStudio.kt",
+      "size": 10880,
+      "sha": "ea39272998f7a28ec39aeeb1aaed535022138342"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/LocationMap.kt",
+      "size": 11163,
+      "sha": "25c6b2f79c348606e740d89857a75c83d8e4a49f"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/LogShare.kt",
+      "size": 2219,
+      "sha": "18568d93c64fcb9301c3e5717b1eb8e6690bc683"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/LoginField.kt",
+      "size": 3598,
+      "sha": "22a19288dcfdb8972319699ccba8774e3764e34e"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/OnboardingScreen.kt",
+      "size": 20607,
+      "sha": "b691f5807e6533e2a91087c4fd1592569606ef73"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/OnboardingStudio.kt",
+      "size": 16773,
+      "sha": "71874e9e2f99f96aad38ef6b1079f6bc2674afef"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/OtaScreen.kt",
+      "size": 21475,
+      "sha": "f84b2a81aaf7b9b87887bc15e7e6a8cea79f6994"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/OtaStudio.kt",
+      "size": 17161,
+      "sha": "eedb3a166be50b764f513c8957df2009ae73e1a2"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/OzIcons.kt",
+      "size": 2476,
+      "sha": "ce7a73a8735944c611e712ae4c026b1463ad0f1c"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/ParkingScreen.kt",
+      "size": 14701,
+      "sha": "77b9083bb3c254e2b115715561c7d93a21c4044e"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/ParkingStudio.kt",
+      "size": 18960,
+      "sha": "0505c6bba1a8b7c4ca01fddca1cd8c5c5af8cc29"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/ScheduleScreen.kt",
+      "size": 28491,
+      "sha": "a1ee2fa076b2d7ac67b035b913bf37a2d4e885f7"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/ScheduleStudio.kt",
+      "size": 13406,
+      "sha": "bf3b48dd09aee06795a8c465b32c4fff93c92767"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/SecurityScreen.kt",
+      "size": 34142,
+      "sha": "2e51b6225bac68ea1cef3753299dbc58039fcfe0"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/SecurityStudio.kt",
+      "size": 16003,
+      "sha": "2d8dc8fd4fa33c0a97d069951193668b220fb2a4"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/SensitiveClipboard.kt",
+      "size": 1145,
+      "sha": "01df5963b3422ccdbaf1411558f860e641168219"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/SentryScreen.kt",
+      "size": 9399,
+      "sha": "85dba7091681aa7663c79c886cc472147675cd48"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/SettingsScreen.kt",
+      "size": 49197,
+      "sha": "83455e144bf04402725b9de4573b11435e42c0ca"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/SettingsStudio.kt",
+      "size": 21138,
+      "sha": "bb92d166ca455e378e3313efb3800c5b0817f09b"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/SetupScreen.kt",
+      "size": 32700,
+      "sha": "5e6612e0aed1039779bb7efa4105e026846860ef"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/SetupStudio.kt",
+      "size": 22150,
+      "sha": "b2f2a07e3f863fac69b958cde0712dc57fdb3dc5"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/SheetsStudio.kt",
+      "size": 14804,
+      "sha": "96c90444f1ecb8b64ae1bc3f8c97255dbf6715e9"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/StudioKit.kt",
+      "size": 23910,
+      "sha": "f3ef499e489ae2a0af2caf119b3001edf9140347"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/VehicleScreen.kt",
+      "size": 94908,
+      "sha": "43a129d5876bd796a2aa046c5f5b9425bf3d9e06"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/VehicleStudio.kt",
+      "size": 46463,
+      "sha": "e5166eb905c544ace20ac29cca088c495a8f216a"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/ui/theme/Theme.kt",
+      "size": 15803,
+      "sha": "b2e4476b57290f7d095c5ed155bc1ee163a710a8"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/wear/PhoneKeyPush.kt",
+      "size": 2727,
+      "sha": "45f8d3e7fad0f9116964fa45d9f056ffbd7cd3ef"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/wear/PhoneKeySyncService.kt",
+      "size": 10804,
+      "sha": "d09b7d8e3581c5c9ab57c1f2a00e4956203f3a10"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/wear/WearCarPicture.kt",
+      "size": 7156,
+      "sha": "90d2f493c6e829dcaf625efc6d3ee2ff2a378632"
+    },
+    {
+      "path": "app/src/main/java/com/openzeekr/app/widget/QuickActionWidget.kt",
+      "size": 20525,
+      "sha": "71cb057a33bc5466f3c9f521f2d516b4313977f4"
+    },
+    {
+      "path": "app/src/main/res/drawable-night/widget_preview.xml",
+      "size": 3456,
+      "sha": "799505ca12ef5969a733ddfd7dfda6929e5bc2d8"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_background.xml",
+      "size": 839,
+      "sha": "9f597abb8d058a157f6694b23ac15f87cc0c877f"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "size": 7159,
+      "sha": "aa2674547385cf359d876d805bff60ca3a613a47"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_widget_charge.xml",
+      "size": 589,
+      "sha": "072af93c1181eab07de1ced6463b15fe841bb740"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_widget_flash.xml",
+      "size": 927,
+      "sha": "045cf18aada284196010508384774321004940d6"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_widget_lock.xml",
+      "size": 643,
+      "sha": "7bc0970b04bbf24b318f5d2f6fa01250aeb017e9"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_widget_sentry.xml",
+      "size": 468,
+      "sha": "ed8b449db3ba1b897b5aceaca678f6242a6c96b9"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_widget_sentry_off.xml",
+      "size": 557,
+      "sha": "c98de60698cc94d14183e2415799a2c245a923a5"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_widget_trunk.xml",
+      "size": 595,
+      "sha": "61cd21038637ed1e2df4aa8b02c87996c5c7964e"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_widget_unlock.xml",
+      "size": 637,
+      "sha": "66c75912bdd0d35b73775fc700522823df8f2865"
+    },
+    {
+      "path": "app/src/main/res/drawable/widget_preview.xml",
+      "size": 3457,
+      "sha": "3ac9f4642d32acfc390e9b999da43b983363912d"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "size": 344,
+      "sha": "b3e26b4c60c27edeec7775191674317dd7a9f652"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "size": 344,
+      "sha": "b3e26b4c60c27edeec7775191674317dd7a9f652"
+    },
+    {
+      "path": "app/src/main/res/values-ar/strings.xml",
+      "size": 81893,
+      "sha": "cbcb29a859f1266caab6bdee06da072e15d31028"
+    },
+    {
+      "path": "app/src/main/res/values-ar/strings_studio.xml",
+      "size": 4714,
+      "sha": "451e112bfd0ef1d0221a225302b6736bf7070f73"
+    },
+    {
+      "path": "app/src/main/res/values-bg/strings.xml",
+      "size": 92958,
+      "sha": "9f69e1e43e043f15c414f05219f962d5c2acf295"
+    },
+    {
+      "path": "app/src/main/res/values-bg/strings_studio.xml",
+      "size": 4941,
+      "sha": "e049caabb51cb8503351b8c6b2305797702ccb14"
+    },
+    {
+      "path": "app/src/main/res/values-cs/strings.xml",
+      "size": 71205,
+      "sha": "b15d841fb56a9162fe4bbef7c54f7f152b6c74d7"
+    },
+    {
+      "path": "app/src/main/res/values-cs/strings_studio.xml",
+      "size": 4072,
+      "sha": "a0d8c305e8fba692813db36e116ca68a0270ec09"
+    },
+    {
+      "path": "app/src/main/res/values-da/strings.xml",
+      "size": 68802,
+      "sha": "61158de58576185a136d3eabc35d3325e00b79fd"
+    },
+    {
+      "path": "app/src/main/res/values-da/strings_studio.xml",
+      "size": 3830,
+      "sha": "176143dd667f36fa0c951463f7c45b4b19b9f75c"
+    },
+    {
+      "path": "app/src/main/res/values-de/strings.xml",
+      "size": 72332,
+      "sha": "d205c0a5c0de09dfe72be313839edcf21aad1749"
+    },
+    {
+      "path": "app/src/main/res/values-de/strings_studio.xml",
+      "size": 3962,
+      "sha": "3c033fcd906ab78a38203818873f7d5b2f1702b6"
+    },
+    {
+      "path": "app/src/main/res/values-el/strings.xml",
+      "size": 95672,
+      "sha": "869e10536431ce4efaa04730c9d56a4637defaa1"
+    },
+    {
+      "path": "app/src/main/res/values-el/strings_studio.xml",
+      "size": 5209,
+      "sha": "7a5a1491bff06897d159868c25d68c38ee4cc35f"
+    },
+    {
+      "path": "app/src/main/res/values-es-rMX/strings.xml",
+      "size": 71949,
+      "sha": "59908c3be7a28e693fb817a3c22fe8623fc1f46a"
+    },
+    {
+      "path": "app/src/main/res/values-es-rMX/strings_studio.xml",
+      "size": 4078,
+      "sha": "1d80401ca90cda59f969fca1e079a36acbaae609"
+    },
+    {
+      "path": "app/src/main/res/values-es/strings.xml",
+      "size": 71918,
+      "sha": "13cd8198c2f6238f53065c37162ce1d243dd5c71"
+    },
+    {
+      "path": "app/src/main/res/values-es/strings_studio.xml",
+      "size": 4090,
+      "sha": "c6985c54ffd2c98a3693a12cee4f63731aac07a7"
+    },
+    {
+      "path": "app/src/main/res/values-et/strings.xml",
+      "size": 69340,
+      "sha": "c3fdb9cf71bd3bb827e4cb0e01f45f81dded82ac"
+    },
+    {
+      "path": "app/src/main/res/values-et/strings_studio.xml",
+      "size": 3891,
+      "sha": "b6f1fdd0470ad687f32261b920726fb07fcf43c7"
+    },
+    {
+      "path": "app/src/main/res/values-fi/strings.xml",
+      "size": 70945,
+      "sha": "7600321713dda21362bc52300a33855d70986ee6"
+    },
+    {
+      "path": "app/src/main/res/values-fi/strings_studio.xml",
+      "size": 3947,
+      "sha": "02dc94bbd259606f9b02d5c00d1a9f9287b9c6c1"
+    },
+    {
+      "path": "app/src/main/res/values-fr/strings.xml",
+      "size": 73854,
+      "sha": "a89472a9bfc5b7a6312b5f9815097ebfbe703b82"
+    },
+    {
+      "path": "app/src/main/res/values-fr/strings_studio.xml",
+      "size": 4168,
+      "sha": "9428a4c5bcf752965300443bbc9454e64370aa5d"
+    },
+    {
+      "path": "app/src/main/res/values-ga/strings.xml",
+      "size": 73496,
+      "sha": "0b8fef731127648068f6cec17aef0c976923bd47"
+    },
+    {
+      "path": "app/src/main/res/values-ga/strings_studio.xml",
+      "size": 4261,
+      "sha": "6e2768f16753493686ce0d9f847908679a4652c7"
+    },
+    {
+      "path": "app/src/main/res/values-hr/strings.xml",
+      "size": 71351,
+      "sha": "d2ca63f94b7dbb7c7de0748b6398e0aacaed1329"
+    },
+    {
+      "path": "app/src/main/res/values-hr/strings_studio.xml",
+      "size": 4011,
+      "sha": "7fa41cd16d4f17e3dc1fbf54d53a61ea410c8b63"
+    },
+    {
+      "path": "app/src/main/res/values-hu/strings.xml",
+      "size": 73406,
+      "sha": "a07bf99ba7f944ccdf96d8d2d349293341fe5faa"
+    },
+    {
+      "path": "app/src/main/res/values-hu/strings_studio.xml",
+      "size": 4035,
+      "sha": "6754526c87c3051cdfc41c09692ecc25f6ea17b8"
+    },
+    {
+      "path": "app/src/main/res/values-it/strings.xml",
+      "size": 71626,
+      "sha": "36441b9b72184c9f5cb4ece80110346b57eac823"
+    },
+    {
+      "path": "app/src/main/res/values-it/strings_studio.xml",
+      "size": 4040,
+      "sha": "984db2e5e95716b48fd11ad107f8a31d78b03db3"
+    },
+    {
+      "path": "app/src/main/res/values-lt/strings.xml",
+      "size": 72804,
+      "sha": "c8f154335cc859c9475fd4267992b96d30c85399"
+    },
+    {
+      "path": "app/src/main/res/values-lt/strings_studio.xml",
+      "size": 4148,
+      "sha": "e16a0abc9728afca443b758c958b22c6a81a9086"
+    },
+    {
+      "path": "app/src/main/res/values-lv/strings.xml",
+      "size": 73145,
+      "sha": "1a13b96c41a640e30204f4f08f00f322d8e78717"
+    },
+    {
+      "path": "app/src/main/res/values-lv/strings_studio.xml",
+      "size": 4137,
+      "sha": "a6aec820a4c8bdd3132dc315f01b5614a3859150"
+    },
+    {
+      "path": "app/src/main/res/values-mt/strings.xml",
+      "size": 72420,
+      "sha": "56815cf5743f53c3c7e3a6894e5a45f14b0c1e02"
+    },
+    {
+      "path": "app/src/main/res/values-mt/strings_studio.xml",
+      "size": 4230,
+      "sha": "7344a59779db78b0e2754791804a39b9d744bdb6"
+    },
+    {
+      "path": "app/src/main/res/values-nb/strings.xml",
+      "size": 68832,
+      "sha": "ed289cb6f32a6bc40cd6c77d2de5f277d56ce018"
+    },
+    {
+      "path": "app/src/main/res/values-nb/strings_studio.xml",
+      "size": 3816,
+      "sha": "b89d7acb05aeb796052ee5960f18af7aa9a3198d"
+    },
+    {
+      "path": "app/src/main/res/values-nl/strings.xml",
+      "size": 70816,
+      "sha": "07858556c291d560f3be77942c164caaa55c1dc6"
+    },
+    {
+      "path": "app/src/main/res/values-nl/strings_studio.xml",
+      "size": 3927,
+      "sha": "41930ae4998e71f7935f374e1678739757b3d2f8"
+    },
+    {
+      "path": "app/src/main/res/values-pl/strings.xml",
+      "size": 71555,
+      "sha": "77b918d1a90e8e0def1703ca8693c2c080596d78"
+    },
+    {
+      "path": "app/src/main/res/values-pl/strings_studio.xml",
+      "size": 4125,
+      "sha": "a66b195f07f5eb72967f47f73ac96d3537549bc5"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings.xml",
+      "size": 72115,
+      "sha": "bbc60db452deaeaa41cb2f3864230590071c6edf"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings_studio.xml",
+      "size": 4102,
+      "sha": "05d351c2d34e3a8717bd34dc4dccfd9d912d88ac"
+    },
+    {
+      "path": "app/src/main/res/values-pt/strings.xml",
+      "size": 72357,
+      "sha": "c77a74ae666366346af62137c884a22cbb1993d6"
+    },
+    {
+      "path": "app/src/main/res/values-pt/strings_studio.xml",
+      "size": 4071,
+      "sha": "6737cb0b56d52a91e59a9c1c78afb387a3846da0"
+    },
+    {
+      "path": "app/src/main/res/values-ro/strings.xml",
+      "size": 72474,
+      "sha": "15d461dbdde85d30d43b93ce4bd4006ff4ea2217"
+    },
+    {
+      "path": "app/src/main/res/values-ro/strings_studio.xml",
+      "size": 4048,
+      "sha": "4671b3ef19e714b1ed9466f1b6a31069e3f3e045"
+    },
+    {
+      "path": "app/src/main/res/values-sk/strings.xml",
+      "size": 71454,
+      "sha": "0caebb617d9f0746603fe64dacd3f538cb09cf1f"
+    },
+    {
+      "path": "app/src/main/res/values-sk/strings_studio.xml",
+      "size": 4092,
+      "sha": "dc9ac95ea7ad6039aba40c3227447250a63e7534"
+    },
+    {
+      "path": "app/src/main/res/values-sl/strings.xml",
+      "size": 70153,
+      "sha": "3ba5239678edd95e999110b7e31216f402fabee4"
+    },
+    {
+      "path": "app/src/main/res/values-sl/strings_studio.xml",
+      "size": 3998,
+      "sha": "4a8497b5236a2daf95a55bab2d677629adde0859"
+    },
+    {
+      "path": "app/src/main/res/values-sv/strings.xml",
+      "size": 69570,
+      "sha": "891cf7d68d833b6ab1488da1b39f1c788745bf06"
+    },
+    {
+      "path": "app/src/main/res/values-sv/strings_studio.xml",
+      "size": 3863,
+      "sha": "d0dd1f1187609a092c9fcbf56063cde01ff7a3ad"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "size": 70625,
+      "sha": "b40ff2718bb4bbca1dc495e21f41a23ee5d81caf"
+    },
+    {
+      "path": "app/src/main/res/values/strings_studio.xml",
+      "size": 5852,
+      "sha": "c4268f0e57ec13ec00fbe25eef859e8af2235a89"
+    },
+    {
+      "path": "app/src/main/res/values/themes.xml",
+      "size": 188,
+      "sha": "51fd860d0e49cd28c0312412cf5c547f887c32aa"
+    },
+    {
+      "path": "app/src/main/res/xml/file_paths.xml",
+      "size": 193,
+      "sha": "fd568ce73df29b2555033696ab44350abcd8030d"
+    },
+    {
+      "path": "app/src/main/res/xml/quick_action_widget_info.xml",
+      "size": 1228,
+      "sha": "0c1f69ffd68441dc4cb7c60017469e4420e71127"
+    },
+    {
+      "path": "branding/concepts/concept_a_charge_ring.svg",
+      "size": 611,
+      "sha": "f9570c071a02f36732e07cb3a0637dbdafcdc2ec"
+    },
+    {
+      "path": "branding/concepts/concept_b_open_switch.svg",
+      "size": 501,
+      "sha": "bf59ecdcfe5c64c917feb6d7fcd07809afcbe655"
+    },
+    {
+      "path": "branding/concepts/concept_c_z_lane.svg",
+      "size": 554,
+      "sha": "2ca8b1d0f68aa18a6033f553c740e34c2c26048c"
+    },
+    {
+      "path": "branding/openzeekr_icon.svg",
+      "size": 5884,
+      "sha": "d8bf6a364d6201ce38910ef9c2f49ba4b8ad1d97"
+    },
+    {
+      "path": "branding/openzeekr_logo.svg",
+      "size": 5814,
+      "sha": "6eb919a7e2a474d4bd0d8eb9886e6264624d5304"
+    },
+    {
+      "path": "build.gradle.kts",
+      "size": 3962,
+      "sha": "1d19df4d9198a1aeddd5080814b9a21fcc6c1ece"
+    },
+    {
+      "path": "core/build.gradle.kts",
+      "size": 6327,
+      "sha": "b3274f07021c4f683c7c1230862164d46ae72891"
+    },
+    {
+      "path": "core/lint-baseline.xml",
+      "size": 4421,
+      "sha": "6ccf03930e5b9f0c0d5c9f8b8e116f3063e36075"
+    },
+    {
+      "path": "core/secrets_firebase.xml.example",
+      "size": 1933,
+      "sha": "2e0ed8ba0950c1bfe0d180eb913ec80cc5345de9"
+    },
+    {
+      "path": "core/src/main/AndroidManifest.xml",
+      "size": 4319,
+      "sha": "c2ed60a7ee2db2ee9652d9a404a2de4124883a77"
+    },
+    {
+      "path": "core/src/main/cpp/CMakeLists.txt",
+      "size": 1137,
+      "sha": "2633e0f15d338db305c494d4b89a2320ed8dc003"
+    },
+    {
+      "path": "core/src/main/cpp/ozsecrets.c",
+      "size": 3929,
+      "sha": "f9f9e2dc04fb15f7d3737039cd082d4a408e2e04"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/AppForeground.kt",
+      "size": 408,
+      "sha": "ec4c8bf39fdc15f50872653da0406daabce2c12d"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/Deps.kt",
+      "size": 13330,
+      "sha": "e844665c6d31ca7765f44aee9da5ec5ceac23f57"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/DepsHolder.kt",
+      "size": 319,
+      "sha": "e27714cc7449600257e31859c0d1d348f0f613d5"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/ActivityRecognitionReceiver.kt",
+      "size": 1130,
+      "sha": "70753313d35fa99a27b2e35179b009978cf4da6e"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/BleScanReceiver.kt",
+      "size": 5094,
+      "sha": "81d62c030ed25762ddd312a4c2900223083b93e7"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/CalibrationTestController.kt",
+      "size": 20572,
+      "sha": "1f71d02353d9a48b3a50d48fd0f0e6bd928865a9"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkBleManager.kt",
+      "size": 73069,
+      "sha": "5a5a982a7d73f8c27123b1fd1634c6a486e33016"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkCredential.kt",
+      "size": 6162,
+      "sha": "ac836a7ceb45723bbccae1301cd63c0e73aa42ea"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkCrypto.kt",
+      "size": 11181,
+      "sha": "11b66bf9bb9f420527560fcd925974c62b56d387"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkFragmenter.kt",
+      "size": 3255,
+      "sha": "0a216c779eccfe273895b4040cbb80442c6b0226"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkFrame.kt",
+      "size": 4390,
+      "sha": "662f7e4ee68d62b5b9c6e2bb9a3ef661db719878"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkIdentity.kt",
+      "size": 8883,
+      "sha": "c7c5e90086903bc7cbf404fa4d552d4ea854724d"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkLockController.kt",
+      "size": 5101,
+      "sha": "a82a466201b004784a201b4b75bb07a4a4103d8e"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkProtocol.kt",
+      "size": 13317,
+      "sha": "b2cd22aec56f09af1c01e67694b04b026fdd2f04"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkProvisioning.kt",
+      "size": 34455,
+      "sha": "981c79a7ae7ad8a3746b88571c2168c8443dc441"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkSession.kt",
+      "size": 6760,
+      "sha": "417555610e9830bbcebb032f6a4d955ac11fe308"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/DkTrust.kt",
+      "size": 11423,
+      "sha": "bda09d6c3b457a90f82f0f3006a697f2ee203b91"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/MotionMonitor.kt",
+      "size": 17517,
+      "sha": "98ef951bc8016feebac673f4136c582556205d21"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/PhoneStatusProvider.kt",
+      "size": 2294,
+      "sha": "4c1119d95479f6f26ef06c46a6a5543361ca93fe"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/ProximityController.kt",
+      "size": 66211,
+      "sha": "4a88751b0cde01432fa69d70ba77c7981707be16"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/ProximityService.kt",
+      "size": 35150,
+      "sha": "4c5b9f66fe36daff73755da00ba9013456e3d02d"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/RealDkSession.kt",
+      "size": 49143,
+      "sha": "398b01feec3da9dbf347c7b976e66cdd7a914ff2"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/rpa/RpaController.kt",
+      "size": 18773,
+      "sha": "90338e06a0bc4f887f21f50909ff98c5c4a2912a"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/ble/rpa/RpaOpcodes.kt",
+      "size": 2652,
+      "sha": "6f75663b7270476d03e667c472426dfa09121222"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/config/ConfigStore.kt",
+      "size": 17539,
+      "sha": "21a7891198ac7197b2be12951c5c0a0c198a4dbd"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/config/SecretsConfig.kt",
+      "size": 29930,
+      "sha": "96572f43d6fdd1173aeb28c90e00e7c52fc71d4f"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/config/Units.kt",
+      "size": 1971,
+      "sha": "059d67b21472c4d4ed6bf55dbb32a4bbc3110346"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/AccountLogin.kt",
+      "size": 33261,
+      "sha": "ddd165fd7504c06d847e7d49d86147e534b37b45"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/ApiClient.kt",
+      "size": 7355,
+      "sha": "e2ea5b398d4694b01e2c4e172ada3f9231e0e922"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/InboxAuthToken.kt",
+      "size": 3316,
+      "sha": "fd5e6a8883f03d8b349d98a26962af7f3a08191c"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/Interceptors.kt",
+      "size": 11136,
+      "sha": "aa47d99096a1d5096924b41de5b687229b46510b"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/OverseasSign.kt",
+      "size": 3112,
+      "sha": "d67c24818fa3068161a101d23a0c6f6a46953b3f"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/Region.kt",
+      "size": 6294,
+      "sha": "d71b6d85488dabfee7c2cc4ceb93157f36ab2318"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/SessionSignal.kt",
+      "size": 1131,
+      "sha": "d09dff937e630640f886b35cda7f9732208154f8"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/Signing.kt",
+      "size": 7348,
+      "sha": "790fd735efddac36a928fe7d99d39fcc0f0509ac"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/TspApi.kt",
+      "size": 15597,
+      "sha": "758c369b8f4b164356165bb65110aeab51423c39"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/UpdateChecker.kt",
+      "size": 2701,
+      "sha": "583934c253c03f816f27255769bda753c666e60c"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/VinCrypto.kt",
+      "size": 1538,
+      "sha": "66673ff87478e77688f1b83f150e0b6e00d0013e"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/ZeekrConst.kt",
+      "size": 7605,
+      "sha": "f73d8e78ce5bcb7a0ca0e46d983ba1ac3a6270a9"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/net/model/Models.kt",
+      "size": 87794,
+      "sha": "17726b6de349d7496f5a0d1054ee3fd22aad43c7"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/push/PushModels.kt",
+      "size": 1725,
+      "sha": "58d570131be4b86a43f59a10d783a5f5d461db24"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/push/PushRegistrar.kt",
+      "size": 10254,
+      "sha": "b1c215dc78c2c53ae32d296c513e201650592c62"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/remote/AuthAlertState.kt",
+      "size": 2166,
+      "sha": "a2aa8490152e0057d252363d36102c41241a1b37"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/remote/CapabilityHolder.kt",
+      "size": 2702,
+      "sha": "f5c52e50a1943451846486742cf624149c50cfec"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/remote/Command.kt",
+      "size": 15621,
+      "sha": "a41a40036ec47ea851802ed2885d37707d4f0204"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/remote/Repositories.kt",
+      "size": 65721,
+      "sha": "0578318e0429761c70585aef060823caf04e1e01"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/remote/SentryAutoArmer.kt",
+      "size": 8900,
+      "sha": "675c8f6a9c6891b279fa941c5c5c9e25edff91a7"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/remote/VehicleControl.kt",
+      "size": 3672,
+      "sha": "246b32a9ab409a110c6ddfc336af6b93cb13e480"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/remote/VehicleStatusHolder.kt",
+      "size": 5679,
+      "sha": "782985a9c0ca0328a3c43fd4da682b2c978fd68b"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/util/CarNotificationCategory.kt",
+      "size": 4654,
+      "sha": "a969af16e07bf19d2ce6711ac9a3c947f99ecab5"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/util/CarNotifier.kt",
+      "size": 6546,
+      "sha": "837b4bd6b0e0b5a5ae3e5f3a793a225d7258394f"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/util/LogCrypto.kt",
+      "size": 4677,
+      "sha": "81393a20d06458a7d0ad4a5c3f0c49dda67e8dc2"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/util/Logx.kt",
+      "size": 6068,
+      "sha": "aa3a77d263a200a704e5625dd12c1212883019ec"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/util/NativeSecrets.kt",
+      "size": 4162,
+      "sha": "9cba73a4ab194e20c745e88a4537fa9d6065258f"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/wear/WearCarImage.kt",
+      "size": 1684,
+      "sha": "bdce656231aa1258dff94a46cb176be78cbddf70"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/wear/WearKeyProtocol.kt",
+      "size": 2930,
+      "sha": "165ad889d6ea32f6c1c72eb070da7c71e1039f90"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/wear/WearLinkArbiter.kt",
+      "size": 1577,
+      "sha": "8647e28553b382bf17ff22a12ce7c93a6eab383f"
+    },
+    {
+      "path": "core/src/main/java/com/openzeekr/app/wear/WearVehicleSnapshot.kt",
+      "size": 2798,
+      "sha": "a7cdf08bc7ff8f315c20c429bca6c96900e24038"
+    },
+    {
+      "path": "core/src/main/res/drawable/ic_logo.xml",
+      "size": 4856,
+      "sha": "0b8f07770749fc73b8ef20eceda408ddce14ec6d"
+    },
+    {
+      "path": "core/src/main/res/values-bg/strings.xml",
+      "size": 2916,
+      "sha": "326c828cc7ff0a23c42611366c262d37284889ea"
+    },
+    {
+      "path": "core/src/main/res/values-cs/strings.xml",
+      "size": 2227,
+      "sha": "0cae71d7dbb70744dad1e22bbeb4beca0249f0c6"
+    },
+    {
+      "path": "core/src/main/res/values-da/strings.xml",
+      "size": 2142,
+      "sha": "39a5d98bd7e5b1327b106751e2a5d6f8714018a4"
+    },
+    {
+      "path": "core/src/main/res/values-de/strings.xml",
+      "size": 2155,
+      "sha": "01b2a56207242366a3d581f555dd31c4df4ca7c9"
+    },
+    {
+      "path": "core/src/main/res/values-el/strings.xml",
+      "size": 2994,
+      "sha": "0b05018c18b6f57bd167435c2041c2a0a555819f"
+    },
+    {
+      "path": "core/src/main/res/values-es-rMX/strings.xml",
+      "size": 2214,
+      "sha": "e6e5ca057431e544c661a6f023488f66435962e8"
+    },
+    {
+      "path": "core/src/main/res/values-es/strings.xml",
+      "size": 2238,
+      "sha": "37df6d97edaa068ad96f810b491ee46bf4a1c186"
+    },
+    {
+      "path": "core/src/main/res/values-et/strings.xml",
+      "size": 2120,
+      "sha": "533af35c0ac9574222de314b8f0674b824d80957"
+    },
+    {
+      "path": "core/src/main/res/values-fi/strings.xml",
+      "size": 2188,
+      "sha": "4c3a166159af691044bab82f45bfe06b21cf8022"
+    },
+    {
+      "path": "core/src/main/res/values-fr/strings.xml",
+      "size": 2281,
+      "sha": "0af47b74d9bf431488b90c836f5d373dfa666db9"
+    },
+    {
+      "path": "core/src/main/res/values-ga/strings.xml",
+      "size": 2305,
+      "sha": "8e3d8c08eb1f9ffc778f4711aa7786cb35e090a5"
+    },
+    {
+      "path": "core/src/main/res/values-hr/strings.xml",
+      "size": 2220,
+      "sha": "7c79c38a219d8b51a0edb649db599618ce7a84cb"
+    },
+    {
+      "path": "core/src/main/res/values-hu/strings.xml",
+      "size": 2257,
+      "sha": "a61936a2ef8ac7058c84040c52e0cac00a9a329b"
+    },
+    {
+      "path": "core/src/main/res/values-it/strings.xml",
+      "size": 2211,
+      "sha": "9e5661e83472febc852970d4f1f4ce3fe56dc47f"
+    },
+    {
+      "path": "core/src/main/res/values-lt/strings.xml",
+      "size": 2245,
+      "sha": "0fc2fbea44ddff80ddf58944f77d76ef0cdd4041"
+    },
+    {
+      "path": "core/src/main/res/values-lv/strings.xml",
+      "size": 2266,
+      "sha": "c2d696397dd533a436956950b3b69f3fdced09e4"
+    },
+    {
+      "path": "core/src/main/res/values-mt/strings.xml",
+      "size": 2289,
+      "sha": "d8a17f5596d8824881748766e4a6ceb9cb472940"
+    },
+    {
+      "path": "core/src/main/res/values-nl/strings.xml",
+      "size": 2180,
+      "sha": "f1df2f76ed5dae01597d90f09756a177b394195d"
+    },
+    {
+      "path": "core/src/main/res/values-pl/strings.xml",
+      "size": 2207,
+      "sha": "82bc176942b489d0f968dfb50fb3f9d63190e6d5"
+    },
+    {
+      "path": "core/src/main/res/values-pt-rBR/strings.xml",
+      "size": 2230,
+      "sha": "c21a3dc004fa5833b738fbaaa65c8c397f123f81"
+    },
+    {
+      "path": "core/src/main/res/values-pt/strings.xml",
+      "size": 2227,
+      "sha": "dfe9dd9872672a7cea53c9d1c6387146f70da631"
+    },
+    {
+      "path": "core/src/main/res/values-ro/strings.xml",
+      "size": 2219,
+      "sha": "fd04d74834de77336f0be696891d3b647eb85555"
+    },
+    {
+      "path": "core/src/main/res/values-sk/strings.xml",
+      "size": 2232,
+      "sha": "3e9c70422210ff4c1ca014e855a984beb57c435c"
+    },
+    {
+      "path": "core/src/main/res/values-sl/strings.xml",
+      "size": 2195,
+      "sha": "a806ff4199dcb998be6ca3bb5e8487e1aa736891"
+    },
+    {
+      "path": "core/src/main/res/values-sv/strings.xml",
+      "size": 2164,
+      "sha": "56c36069a8e4d83a1d130773f46bc72d9846452a"
+    },
+    {
+      "path": "core/src/main/res/values/strings.xml",
+      "size": 2089,
+      "sha": "34e6ab5e5cb412f6c200f6865be40669fb73ad8f"
+    },
+    {
+      "path": "core/src/test/java/com/openzeekr/app/ble/DkCmacTest.kt",
+      "size": 3714,
+      "sha": "a71ff0ca2c2b7b706334770e586a8986ad3d6c85"
+    },
+    {
+      "path": "core/src/test/java/com/openzeekr/app/ble/DkTrustPinTest.kt",
+      "size": 2617,
+      "sha": "bb2263b667b17f541c0f4de54af99794755b15bd"
+    },
+    {
+      "path": "core/src/test/java/com/openzeekr/app/config/SecretsConfigExportTest.kt",
+      "size": 1162,
+      "sha": "c937618555b22afd14fe05e83662d9b6136fb70f"
+    },
+    {
+      "path": "core/src/test/java/com/openzeekr/app/config/SignedOutConfigTest.kt",
+      "size": 2700,
+      "sha": "ede6075cf26fafd4fcaf8e5448da6985a5242a60"
+    },
+    {
+      "path": "core/src/test/java/com/openzeekr/app/net/VinCryptoTest.kt",
+      "size": 1542,
+      "sha": "3f89e47af355a155936cf113d9dbf08db675fae5"
+    },
+    {
+      "path": "core/src/test/java/com/openzeekr/app/net/model/ChargePowerTest.kt",
+      "size": 2152,
+      "sha": "80ede34523d72df5f3f6717893cc6483933ac3f3"
+    },
+    {
+      "path": "core/src/test/java/com/openzeekr/app/net/model/InboxNotificationMetadataTest.kt",
+      "size": 3496,
+      "sha": "057e4a4c1fec883ef995f0b1d80bb03e7df30878"
+    },
+    {
+      "path": "core/src/test/java/com/openzeekr/app/util/CarNotificationCategoryTest.kt",
+      "size": 5453,
+      "sha": "1e661d2a243a6aacfdf202cf57c66f9d68917d37"
+    },
+    {
+      "path": "docs/DEVELOPMENT.md",
+      "size": 5251,
+      "sha": "4a642f900172ebe0b1bfedc295e0aaca55deceae"
+    },
+    {
+      "path": "gradle.properties",
+      "size": 356,
+      "sha": "900c328e876f8651e08e0a26689c89cf0c787891"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "size": 200,
+      "sha": "19cfad969bafd581907bf37ef79470a80d807b45"
+    },
+    {
+      "path": "gradlew",
+      "size": 8784,
+      "sha": "d95bf6131dc41079a1665889f84d4cfec92a2bc1"
+    },
+    {
+      "path": "gradlew.bat",
+      "size": 2894,
+      "sha": "640d68685c14950470c82031e02198e220b96e62"
+    },
+    {
+      "path": "keystore.properties.example",
+      "size": 280,
+      "sha": "017a32a49ac69fa071ad8b6ca3d27ac93fb50da9"
+    },
+    {
+      "path": "scripts/README.md",
+      "size": 1920,
+      "sha": "f9882fb2f4d8c5ba5da1a8c769f6f3a2d6210228"
+    },
+    {
+      "path": "scripts/decrypt_log.py",
+      "size": 4747,
+      "sha": "0c6da0bd8c952bfa1fd8082b27a6dd41bcc7a019"
+    },
+    {
+      "path": "secrets.example.json",
+      "size": 270,
+      "sha": "d7987ef0d6d25c0f5d970f68bf8b66810daca70a"
+    },
+    {
+      "path": "secrets.properties.example",
+      "size": 756,
+      "sha": "a03999a78f96a27dbb6e3f7574ee8309b0d0588c"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "size": 2669,
+      "sha": "4bac55352b44029fee6d923897826562931e26a0"
+    },
+    {
+      "path": "third_party/fonts/inter/OFL.txt",
+      "size": 4377,
+      "sha": "21f6aff961064c2e429f570995e446bcdd555422"
+    },
+    {
+      "path": "third_party/fonts/space_grotesk/OFL.txt",
+      "size": 4402,
+      "sha": "f831dbc69f05a4d5abbb54c530f0123bc0ff2d8b"
+    },
+    {
+      "path": "tools/log-decrypt/public_key.pem",
+      "size": 800,
+      "sha": "329332b54038468e635c1d36fddb6afa8c840783"
+    },
+    {
+      "path": "wear/build.gradle.kts",
+      "size": 4443,
+      "sha": "51a297845c9564394f9abd76de639409f56fc682"
+    },
+    {
+      "path": "wear/lint-baseline.xml",
+      "size": 1874,
+      "sha": "cbbfac4abd52cef804f5fea3d8b299c155797575"
+    },
+    {
+      "path": "wear/proguard-rules.pro",
+      "size": 6161,
+      "sha": "86fd6080d8649c4f426b8f05a94d45ec6406e16f"
+    },
+    {
+      "path": "wear/src/main/AndroidManifest.xml",
+      "size": 3529,
+      "sha": "f25c8dfb0e2b9c697bfb6a499d5d94765717b28b"
+    },
+    {
+      "path": "wear/src/main/java/com/openzeekr/wear/KeySync.kt",
+      "size": 4288,
+      "sha": "95792d9b93381da6830778265adceff06896a883"
+    },
+    {
+      "path": "wear/src/main/java/com/openzeekr/wear/MainActivity.kt",
+      "size": 1757,
+      "sha": "94f6afda9d84d62c4e199af2e74e83bffeb36505"
+    },
+    {
+      "path": "wear/src/main/java/com/openzeekr/wear/PhoneLink.kt",
+      "size": 6695,
+      "sha": "e185d4699a6ed204cf11c9eff1b33365623cf4c6"
+    },
+    {
+      "path": "wear/src/main/java/com/openzeekr/wear/WearApp.kt",
+      "size": 30696,
+      "sha": "57bb3a2313ef1ff2325fad70118e86694e4cb8e7"
+    },
+    {
+      "path": "wear/src/main/java/com/openzeekr/wear/WearCar.kt",
+      "size": 3661,
+      "sha": "549d89d1b7f5a84dd7e885584730637efbb2a590"
+    },
+    {
+      "path": "wear/src/main/java/com/openzeekr/wear/WearKit.kt",
+      "size": 10016,
+      "sha": "0eb93fff8b98ed0aec8289c3fd9e4605eb37c2ef"
+    },
+    {
+      "path": "wear/src/main/java/com/openzeekr/wear/WearTheme.kt",
+      "size": 3085,
+      "sha": "9129a22cb45a26f118f1782cec03ea4c4420a42e"
+    },
+    {
+      "path": "wear/src/main/res/drawable/ic_launcher_foreground.xml",
+      "size": 4748,
+      "sha": "36263c4cc8ec3cc12e79509c0fdb18fd88ed8e58"
+    },
+    {
+      "path": "wear/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "size": 270,
+      "sha": "a8a8fa5518fcdb2db0385028800968b2667af71e"
+    },
+    {
+      "path": "wear/src/main/res/values-ar/strings.xml",
+      "size": 4674,
+      "sha": "cd6420eed4e277abce659af407ec6197cbebb860"
+    },
+    {
+      "path": "wear/src/main/res/values-bg/strings.xml",
+      "size": 5155,
+      "sha": "dae3e5fbe808a36f317c4f27167db6ddd47f8a08"
+    },
+    {
+      "path": "wear/src/main/res/values-cs/strings.xml",
+      "size": 4050,
+      "sha": "bf746f61e3c950d4ba464a0db7e6713a786c5edb"
+    },
+    {
+      "path": "wear/src/main/res/values-da/strings.xml",
+      "size": 3922,
+      "sha": "b5329209113d63b41a7e333b60f7b1de756ed079"
+    },
+    {
+      "path": "wear/src/main/res/values-de/strings.xml",
+      "size": 4027,
+      "sha": "6b0c2bfbfbe0e6952004efa7da7e0ce3975f913a"
+    },
+    {
+      "path": "wear/src/main/res/values-el/strings.xml",
+      "size": 5355,
+      "sha": "e03cb28fb26c6fa3432959e0eb00ad8d85c81fbd"
+    },
+    {
+      "path": "wear/src/main/res/values-es-rMX/strings.xml",
+      "size": 4090,
+      "sha": "5e7a855c47ff818fbdce98cb8da21cf6f1c44964"
+    },
+    {
+      "path": "wear/src/main/res/values-es/strings.xml",
+      "size": 4146,
+      "sha": "673418dff72f70e05ae78eb2f4c10e2090f57fde"
+    },
+    {
+      "path": "wear/src/main/res/values-et/strings.xml",
+      "size": 3995,
+      "sha": "620849df11705faff64cb8829b49f5d4c26c2c1a"
+    },
+    {
+      "path": "wear/src/main/res/values-fi/strings.xml",
+      "size": 4075,
+      "sha": "867c761690750b891a8f2cf35fd85d2000139a8f"
+    },
+    {
+      "path": "wear/src/main/res/values-fr/strings.xml",
+      "size": 4248,
+      "sha": "21b7b6ed5670ee91006341ff74c1d65721673018"
+    },
+    {
+      "path": "wear/src/main/res/values-ga/strings.xml",
+      "size": 4076,
+      "sha": "6124608dbb3ff684254c6a26b9b1eb999ee9f65b"
+    },
+    {
+      "path": "wear/src/main/res/values-hr/strings.xml",
+      "size": 4084,
+      "sha": "e522935f986be184877bbaa6ff8282da7de18e90"
+    },
+    {
+      "path": "wear/src/main/res/values-hu/strings.xml",
+      "size": 4112,
+      "sha": "85c278c82340ee1737011f62035d79de8492fb83"
+    },
+    {
+      "path": "wear/src/main/res/values-it/strings.xml",
+      "size": 4033,
+      "sha": "371aaf2393f0a9492c66b6a4daf1299941747b99"
+    },
+    {
+      "path": "wear/src/main/res/values-lt/strings.xml",
+      "size": 4156,
+      "sha": "8fed72e573526d3e788bd62569c277ed17b12725"
+    },
+    {
+      "path": "wear/src/main/res/values-lv/strings.xml",
+      "size": 4119,
+      "sha": "5ac31a8b2863d25d949e9a69186cdbfff862fc78"
+    },
+    {
+      "path": "wear/src/main/res/values-mt/strings.xml",
+      "size": 4173,
+      "sha": "d8d477c97c4268dcc1e642eded793f5962fc064a"
+    },
+    {
+      "path": "wear/src/main/res/values-nb/strings.xml",
+      "size": 3930,
+      "sha": "ec590fd615ff9d51e6db55408bfd1cf75e8da50f"
+    },
+    {
+      "path": "wear/src/main/res/values-nl/strings.xml",
+      "size": 4030,
+      "sha": "62fb7a0bb112d9587a8803ff616509421f8ba567"
+    },
+    {
+      "path": "wear/src/main/res/values-pl/strings.xml",
+      "size": 4089,
+      "sha": "4b979b77cc8f3a75183bd30a33e22e3bd41beb6d"
+    },
+    {
+      "path": "wear/src/main/res/values-pt-rBR/strings.xml",
+      "size": 4142,
+      "sha": "a14d1b86c8432bc20c7bcd1434e83d68039f531b"
+    },
+    {
+      "path": "wear/src/main/res/values-pt/strings.xml",
+      "size": 4188,
+      "sha": "f93bc1b73d920b20923daa6076821d3fe7bc4b45"
+    },
+    {
+      "path": "wear/src/main/res/values-ro/strings.xml",
+      "size": 4149,
+      "sha": "7ba7dc4f5554c1f769a093777de4cd24f6b91018"
+    },
+    {
+      "path": "wear/src/main/res/values-sk/strings.xml",
+      "size": 4119,
+      "sha": "5145097cf2b6419cab0c9ef00f5edb6e8e68f0a9"
+    },
+    {
+      "path": "wear/src/main/res/values-sl/strings.xml",
+      "size": 4015,
+      "sha": "f4c24c0f29e50df472398277bf2a4f42bd396fae"
+    },
+    {
+      "path": "wear/src/main/res/values-sv/strings.xml",
+      "size": 3963,
+      "sha": "615f68925b6262cefcf8710c860294ddda7877d6"
+    },
+    {
+      "path": "wear/src/main/res/values/colors.xml",
+      "size": 82,
+      "sha": "432f2d6107f1bc10258e97afe38b7de478fbd271"
+    },
+    {
+      "path": "wear/src/main/res/values/strings.xml",
+      "size": 5202,
+      "sha": "d7cd313ce1c018d744dd0945c651207d49ccd9a0"
+    }
+  ]
+}

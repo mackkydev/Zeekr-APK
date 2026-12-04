@@ -1,0 +1,82 @@
+[
+  {
+    "path": "aa/src/main/res/raw/aaorg.pkcs12",
+    "size": 3587,
+    "sha": "c69357e71f31b966904f97b1279382de8f683b21"
+  },
+  {
+    "path": "aa/src/main/res/raw/gg.pfx",
+    "size": 3365,
+    "sha": "70017ac20331f3cf2ae3d18a68aad98c3f820284"
+  },
+  {
+    "path": "aa/src/main/res/raw/google.pkcs12",
+    "size": 3365,
+    "sha": "23f1fde6524869a8338b2ef19386231af09be753"
+  },
+  {
+    "path": "aa/src/main/res/raw/keystore.pkcs12",
+    "size": 2413,
+    "sha": "80e8307288ea6bf658a678a22e12e52ae2a19520"
+  },
+  {
+    "path": "app/src/main/res/font/inter_variable.ttf",
+    "size": 876576,
+    "sha": "047c92f6e2212473dc436020afed689527076d44"
+  },
+  {
+    "path": "app/src/main/res/font/space_grotesk_variable.ttf",
+    "size": 136676,
+    "sha": "a1b2e6c26093066510a31147e7aec9abdc8d6c5e"
+  },
+  {
+    "path": "branding/export/ic_launcher_144.png",
+    "size": 7581,
+    "sha": "8e9807a4869b6999eaa4bdd652ed31ccfdefec21"
+  },
+  {
+    "path": "branding/export/ic_launcher_192.png",
+    "size": 10513,
+    "sha": "7a8be356a28c85562579d169d7080b6cc1473875"
+  },
+  {
+    "path": "branding/export/ic_launcher_48.png",
+    "size": 2419,
+    "sha": "e868481b54cdacc711ba2c865e1aebb95d920456"
+  },
+  {
+    "path": "branding/export/ic_launcher_512.png",
+    "size": 29796,
+    "sha": "7203ca12cfe23b2cd003fefa5d0a6d3240260553"
+  },
+  {
+    "path": "branding/export/ic_launcher_72.png",
+    "size": 3813,
+    "sha": "55e3ae6d313b2c279ffc4e5bb7ff33a30f6bc22a"
+  },
+  {
+    "path": "branding/export/ic_launcher_96.png",
+    "size": 5256,
+    "sha": "459c473170d4cd1d168621e6f2b532d1c5235d4e"
+  },
+  {
+    "path": "branding/export/ic_launcher_round_192.png",
+    "size": 12152,
+    "sha": "deb41a8e04560686d776478035d479c00808920f"
+  },
+  {
+    "path": "branding/export/ic_launcher_round_512.png",
+    "size": 34394,
+    "sha": "544f61fb2d4c589715601370a45b2fae0f631e38"
+  },
+  {
+    "path": "gradle/wrapper/gradle-wrapper.jar",
+    "size": 43504,
+    "sha": "2c3521197d7c4586c843d1d3e9090525f1898cde"
+  },
+  {
+    "path": "wear/src/main/res/font/space_grotesk_variable.ttf",
+    "size": 136676,
+    "sha": "a1b2e6c26093066510a31147e7aec9abdc8d6c5e"
+  }
+]
