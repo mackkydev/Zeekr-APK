@@ -40,6 +40,9 @@
     <string name="inbox_studio_has_unread">คุณมีข้อความที่ยังไม่ได้อ่าน</string>
     <string name="inbox_studio_all_read">อ่านทั้งหมดแล้ว</string>
     <string name="inbox_studio_unread_cd">ยังไม่ได้อ่าน</string>
+    <plurals name="carshare_studio_count">
+        <item quantity="other">แชร์กับ %1$d คน</item>
+    </plurals>
     <string name="carshare_studio_people">ผู้ที่มีสิทธิ์ใช้งาน</string>
     <string name="carshare_studio_empty_body">ผู้ที่ได้รับแชร์จะแสดงที่นี่ คุณสามารถเพิกถอนสิทธิ์ได้ทุกเมื่อ</string>
     <string name="onb_studio_region_lead">เลือกภูมิภาคของรถและบัญชี เพื่อใช้เซิร์ฟเวอร์ Zeekr ที่ถูกต้อง</string>

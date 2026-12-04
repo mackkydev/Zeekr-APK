@@ -39,6 +39,7 @@ inbox_studio_has_unread	คุณมีข้อความที่ยัง�
 inbox_studio_all_read	อ่านทั้งหมดแล้ว
 inbox_studio_unread_cd	ยังไม่ได้อ่าน
 carshare_studio_people	ผู้ที่มีสิทธิ์ใช้งาน
+carshare_studio_count.other	แชร์กับ %1$d คน
 carshare_studio_empty_body	ผู้ที่ได้รับแชร์จะแสดงที่นี่ คุณสามารถเพิกถอนสิทธิ์ได้ทุกเมื่อ
 onb_studio_region_lead	เลือกภูมิภาคของรถและบัญชี เพื่อใช้เซิร์ฟเวอร์ Zeekr ที่ถูกต้อง
 onb_studio_region_keys_note	แต่ละภูมิภาคต้องใช้คีย์ของตนเอง (zeekr_key_extractor --region %1$s) คุณจะใส่คีย์ในขั้นถัดไป

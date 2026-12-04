@@ -25,9 +25,22 @@ def generate(module, filename, dictionary):
     translations = read_tsv(ROOT / "tools/translations/th" / dictionary)
     output = ET.Element("resources")
     required = {e.get("name") for e in base if e.tag == "string" and e.get("translatable") != "false"}
-    if required != set(translations):
-        raise ValueError(f"{module}/{filename}: missing={required-set(translations)}, extra={set(translations)-required}")
+    plural_keys = {e.get("name") + ".other" for e in base if e.tag == "plurals" and e.get("translatable") != "false"}
+    all_keys = required | plural_keys
+    if all_keys != set(translations):
+        raise ValueError(f"{module}/{filename}: missing={all_keys-set(translations)}, extra={set(translations)-all_keys}")
     for original in base:
+        plural_key = original.get("name", "") + ".other"
+        if original.tag == "plurals" and plural_key in plural_keys:
+            # Thai uses the CLDR "other" category for every quantity.
+            source = original.find("item[@quantity='other']")
+            value = translations[plural_key]
+            if source is None or Counter(FORMAT.findall("".join(source.itertext()))) != Counter(FORMAT.findall(value)):
+                raise ValueError("Plural format argument mismatch: " + plural_key)
+            item = ET.Element("plurals", original.attrib)
+            ET.SubElement(item, "item", {"quantity": "other"}).text = value.replace("'", "\\'").replace('"', '\\"')
+            output.append(item)
+            continue
         if original.get("name") not in required:
             continue
         item = copy.deepcopy(original)
