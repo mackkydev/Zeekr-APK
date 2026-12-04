@@ -90,7 +90,7 @@ class BleScanReceiver : BroadcastReceiver() {
     }
 
     companion object {
-        const val ACTION_SCAN_RESULT = "com.openzeekr.app.ble.PRESENCE_SCAN_RESULT"
+        const val ACTION_SCAN_RESULT = "com.mackkydev.zeekrapp.ble.PRESENCE_SCAN_RESULT"
         private const val ENGAGE_WAKELOCK_TAG = "openzeekr:presence-engage"
         private const val ENGAGE_WAKELOCK_MS = 30_000L
     }

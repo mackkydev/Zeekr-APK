@@ -22,6 +22,6 @@ class ActivityRecognitionReceiver : BroadcastReceiver() {
     }
 
     companion object {
-        const val ACTION = "com.openzeekr.app.ACTIVITY_TRANSITION"
+        const val ACTION = "com.mackkydev.zeekrapp.ACTIVITY_TRANSITION"
     }
 }

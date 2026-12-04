@@ -561,9 +561,9 @@ class ProximityService : Service() {
         private const val CAR_MSG_LAST_SEEN = "last_seen_ms"
 
         /** BleScanReceiver → service: the car's advert just entered range (FIRST_MATCH). */
-        const val ACTION_PRESENT = "com.openzeekr.app.ble.PROX_PRESENT"
+        const val ACTION_PRESENT = "com.mackkydev.zeekrapp.ble.PROX_PRESENT"
         /** BleScanReceiver → service: the car's advert left range (MATCH_LOST) or offload dropped. */
-        const val ACTION_ABSENT = "com.openzeekr.app.ble.PROX_ABSENT"
+        const val ACTION_ABSENT = "com.mackkydev.zeekrapp.ble.PROX_ABSENT"
         const val EXTRA_MAC = "mac"
 
         // SIGMOTION ACTIVE window (no wake-up motion sensor):

@@ -10,7 +10,7 @@ permissions:
 
 concurrency:
   group: z-more-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   android:
@@ -49,6 +49,12 @@ jobs:
         run: |
           CODE=$((10000 + GITHUB_RUN_NUMBER))
           ./gradlew verify --no-daemon --stacktrace -Pzmore.versionName="$VERSION_NAME" -Pzmore.versionCode="$CODE"
+      - name: Verify phone and Wear APK identity
+        run: |
+          python3 tools/verify_apk_identity.py \
+            --apkanalyzer "$ANDROID_HOME/cmdline-tools/latest/bin/apkanalyzer" \
+            --phone app/build/outputs/apk/debug/*.apk app/build/outputs/apk/release/*.apk \
+            --watch wear/build/outputs/apk/debug/*.apk wear/build/outputs/apk/release/*.apk
       - name: Upload validation reports
         if: always()
         uses: actions/upload-artifact@v4

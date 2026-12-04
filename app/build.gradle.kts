@@ -18,7 +18,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.openzeekr.app"
+        applicationId = "com.mackkydev.zeekrapp"
         minSdk = 26
         targetSdk = 34
         versionCode = providers.gradleProperty("zmore.versionCode").orElse("10000").get().toInt()

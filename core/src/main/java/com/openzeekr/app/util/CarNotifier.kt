@@ -1,13 +1,17 @@
 package com.openzeekr.app.util
 
+import android.Manifest
+import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
+import androidx.core.content.ContextCompat
 import com.openzeekr.app.net.model.InboxMessage
 import com.openzeekr.core.R
 
@@ -19,7 +23,7 @@ import com.openzeekr.core.R
  */
 object CarNotifier {
     /** Intent extra carrying a message-centre deep link (push `url`, e.g. zeekr-overseas://…). */
-    const val EXTRA_DEEP_LINK = "com.openzeekr.app.extra.DEEP_LINK"
+    const val EXTRA_DEEP_LINK = "com.mackkydev.zeekrapp.extra.DEEP_LINK"
 
     // Labels refresh once per process; revisit this cache if translations are added.
     private var channelsRegistered = false
@@ -53,7 +57,7 @@ object CarNotifier {
         channelsRegistered = true
     }
 
-    /** Post one car message. No-ops (via runCatching) if POST_NOTIFICATIONS isn't granted. */
+    /** Post one car message only when notification permission is available. */
     fun notify(ctx: Context, msg: InboxMessage) {
         ensureChannels(ctx)
         val title = msg.title?.takeIf { it.isNotBlank() } ?: "Zeekr"
@@ -79,7 +83,7 @@ object CarNotifier {
             .setAutoCancel(true)
             .apply { pi?.let { setContentIntent(it) } }
             .build()
-        runCatching { NotificationManagerCompat.from(ctx).notify(msg.notifId(), n) }
+        post(ctx, msg.notifId(), n)
     }
 
     /**
@@ -87,7 +91,7 @@ object CarNotifier {
      * walk-away lock verification warning that the car couldn't lock because a door is open. Reusing a
      * stable [notifId] per alert kind means later calls UPDATE the same notification instead of stacking.
      * [ongoing] keeps it sticky while the condition persists (cleared with a final non-ongoing update or
-     * [cancelAlert]). No-ops (via runCatching) when POST_NOTIFICATIONS isn't granted.
+     * [cancelAlert]). No-ops when POST_NOTIFICATIONS isn't granted.
      */
     fun notifyAlert(
         ctx: Context,
@@ -118,7 +122,18 @@ object CarNotifier {
             .setAutoCancel(!ongoing)
             .apply { pi?.let { setContentIntent(it) } }
             .build()
-        runCatching { NotificationManagerCompat.from(ctx).notify(notifId, n) }
+        post(ctx, notifId, n)
+    }
+
+    private fun post(ctx: Context, id: Int, notification: Notification) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) return
+        try {
+            NotificationManagerCompat.from(ctx).notify(id, notification)
+        } catch (_: SecurityException) {
+            // Permission can be revoked between the check and the notification IPC.
+        }
     }
 
     /** Dismiss an alert previously posted by [notifyAlert]. */
